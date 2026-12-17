@@ -203,6 +203,7 @@ Full documentation (in Spanish) is in [`docs/INDICE.md`](docs/INDICE.md):
 | | |
 |---|---|
 | [`docs/manual/`](docs/manual/01-que-es.md) | **User manual** — install, SD card, boot menu, ROMs and mappers, keyboard/mouse/joystick, WiFi and File-Hunter, audio/video/turbo, case, troubleshooting |
+| [`docs/mxupdate/`](docs/mxupdate/MXUPDATE_manual_EN.pdf) | **MXUPDATE 1.10 manual** (PDF: [English](docs/mxupdate/MXUPDATE_manual_EN.pdf), [Spanish](docs/mxupdate/MXUPDATE_manual_ES.pdf)) — updating the core and the pack from MSX-DOS |
 | [`docs/tecnica/`](docs/tecnica/01-arquitectura.md) | **Technical reference** — architecture, I/O ports, memory maps, the BIOS pack, the RP2040 protocol, synthesis and timing (why nothing more fits), simulation, changelog, open items |
 | [`docs/historico/`](docs/historico/README.md) | Index of bug-hunt reports, design documents and retired code kept in the tree |
 
