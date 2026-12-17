@@ -4,6 +4,13 @@ Resumen técnico de cada release (tags del repo). Las notas completas están en
 [GitHub → Releases](https://github.com/Papipapito/MSXnano/releases). Versión del core =
 puerto `0x2F`.
 
+## MXUPDATE 1.10 — 15 de diciembre de 2026 (sin cambio de core)
+
+- La release v2.1.1 lleva ahora `MXUPDATE.COM` 1.10 (md5 `8921a564`) en lugar del 1.3. En el
+  MSXnano añade el canal beta (`/B`, hoy sin nada publicado); lo demás (ondas del OPL4, varios
+  firmwares, BIOS del turbo R) es de las placas MSXimus. Probado en el banco de MXUPDATE con
+  la versión publicada en la web; la 1.10 no se ha probado en placa.
+
 ## Firmware de la RP2040-Zero — 9 de noviembre de 2026 (sin cambio de core)
 
 - **Teclados con descriptor raro** (AJAZZ AK33, `1a2c:9df5`): en la Placa MSXnano solo llegaba

@@ -126,6 +126,23 @@ Placa: Waveshare **ESP32-C6-LCD-1.3** (240×240). Se alimenta por su propio USB-
 
 ## Actualizar
 
+**Sin PC, desde la v2.1.1:** con `MXUPDATE.COM` en la SD, desde MSX-DOS 2 o Nextor:
+
+```
+MXUPDATE /N               baja la ultima version de msx.barcelona y la graba (necesita WiFi)
+MXUPDATE fichero.UPD      graba un fichero .UPD de la SD
+MXUPDATE /C fichero.UPD   solo lo comprueba
+MXUPDATE MSXNANO.UPD /R   graba el fichero que dejo /N y vuelve a los ajustes de fabrica
+MXUPDATE /H               la ayuda
+```
+
+Graba el core y el pack juntos, comprueba todo antes de borrar nada y relee la flash al
+final. Después, apagar y encender. MXUPDATE se actualiza solo cuando va a internet. Todo está
+en el manual de MXUPDATE 1.10 (PDF): [castellano](../mxupdate/MXUPDATE_manual_ES.pdf) ·
+[inglés](../mxupdate/MXUPDATE_manual_EN.pdf).
+
+**Con el PC:**
+
 Cada versión nueva son los mismos pasos 1 y 2. **El core y el pack van emparejados**: el
 menú **no** lo comprueba (solo enseña la versión del `.fs` en Ajustes, leída del puerto
 0x2F), así que graba siempre el core y el pack de la misma release.
